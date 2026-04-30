@@ -2,8 +2,8 @@ import { useState } from "react";
 import axios from "axios";
 
 function App() {
-  const API = "http://localhost:5000";
-    const API = "http://team-task-manager-production-9328.up.railway.app";
+  
+    const API = "https://team-task-manager-production-9328.up.railway.app";
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
